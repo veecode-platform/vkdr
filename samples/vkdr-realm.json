@@ -142,10 +142,10 @@
   "users": [
     {
       "id": "2f692b52-ccc8-4a5b-8e2c-e813685d1731",
-      "username": "andre",
-      "firstName": "André",
-      "lastName": "Fernandes",
-      "email": "andre.vtg@gmail.com",
+      "username": "alice",
+      "firstName": "Alice",
+      "lastName": "Example",
+      "email": "alice@example.com",
       "emailVerified": true,
       "createdTimestamp": 1718709491648,
       "enabled": true,
@@ -166,7 +166,7 @@
       "username": "teste",
       "firstName": "Teste",
       "lastName": "User",
-      "email": "teste@aqui.com",
+      "email": "teste@example.com",
       "emailVerified": true,
       "createdTimestamp": 1718709456482,
       "enabled": true,
@@ -391,7 +391,7 @@
       "enabled": true,
       "alwaysDisplayInConsole": false,
       "clientAuthenticatorType": "client-secret",
-      "secret": "YuCG7KUAxxNLQCoyrMOwXsqwu1glgNGg",
+      "secret": "CHANGE_ME",
       "redirectUris": [
         "*"
       ],
